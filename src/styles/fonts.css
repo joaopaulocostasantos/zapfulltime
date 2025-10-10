@@ -1,0 +1,36 @@
+@font-face {
+  font-family: "Gotham";
+  src: url("../../public/fonts/GothamXLight.ttf") format("tff");
+  font-weight: 100;
+  font-style: thin;
+}
+@font-face {
+  font-family: "Gotham";
+  src: url("../../public/fonts/GothamLight.ttf") format("tff");
+  font-weight: 300;
+  font-style: light;
+}
+@font-face {
+  font-family: "Gotham";
+  src: url("../../public/fonts/GothamMedium.ttf") format("tff");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gotham";
+  src: url("../../public/fonts/GothamBold.ttf") format("tff");
+  font-weight: 600;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Gotham";
+  src: url("../../public/fonts/GothamBlack.ttf") format("tff");
+  font-weight: 700;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Gotham";
+  src: url("../../public/fonts/GothamUltra.ttf") format("tff");
+  font-weight: 900;
+  font-style: bold;
+}

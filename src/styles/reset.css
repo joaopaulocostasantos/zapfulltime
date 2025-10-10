@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url("fonts.css");
+
+:root {
+  --font-family: "Gotham", sans-serif;
+
+  --color-primary: #f25c05;
+  --color-secondary: #fff9f5;
+  --color-tertiary: #000000;
+  --color-text: #707070;
+}
